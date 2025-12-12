@@ -1,0 +1,60 @@
+1.  Database?
+A database is an organized collection of structured information, or data, typically stored electronically to make it easier to manage, access, and update.
+A database is a collection of data that is stored in a way that allows for efficient retrieval and manipulation. 
+It's like a digital filing system that stores data in a structured format, making it easy to manage and access.
+
+
+
+2.SQL Data Type
+MySQL provides a variety of data types to store different kinds of data. 
+These are broadly categorized into Numeric, String, Date/Time, Spatial, and JSON types. 
+1*. Numeric Data TypesUsed for storing numbers, both integers and decimals.
+Data Type         Description         Example
+1.INT Integer values (whole numbers).  age INT → 25
+2.DECIMAL(p,s)    Fixed-point numbers.  price DECIMAL(10, 2) → 99.99
+3.FLOAT Approximate  floating-point numbers. rating FLOAT → 4.5
+4.TINYINT  Small integers (-128 to 127). is_active TINYINT → 1
+5.BIGINT    Large integers.  population BIGINT → 1500000000
+2*. String Data TypesUsed for storing text, characters, or binary data.
+Data Type         Description                 Example
+1.VARCHAR(n) Variable-length string (up to n chars). name VARCHAR(50) → 'John'
+2.CHAR(n)   Fixed-length string (exactly n chars). code CHAR(5) → 'A1234'
+3.TEXT  Large text data. description TEXT → 'This is a longtext.'
+4.BLOB  Binary large objects (e.g.,images). image BLOB
+5.ENUM   Predefined list of values. status ENUM('active', 'inactive')→ 'active'
+3*. Date and Time Data Types Used for storing dates, times, or both.
+Data Type         Description               Example
+1.DATE     Stores date (YYYY-MM-DD). birth_date DATE → 1990-05-15
+2.DATETIME Stores date and time. created_at DATETIME → 2025-11-24 14:30:00
+3.TIME Stores time (HH:MM:SS). duration TIME → 02:30:00
+4.TIMESTAMP Stores date and time with timezone. updated_at TIMESTAMP → 2025-11-24  14:30:00
+5.YEAR Stores year (4 digits). year YEAR → 2025
+4 *. Spatial Data Types  Used for geographic or geometric data.
+Data Type     Description         Example
+1.POINT     Stores a single point (x, y). location POINT
+2.GEOMETRY Stores geometric data.  shape GEOMETRY
+5*. JSON Data Type  Used for storing JSON-formatted data.
+Data Type             Description             Example
+1.JSON            Stores JSON objects.  data JSON → {"key": "value"}
+
+
+3. Common SQL Commands
+SQL (Structured Query Language) is a standardized programming language used to manage and manipulaterelational databases.
+It allows users to perform operations such as storing, retrieving, updating, and deleting data in a structured format.
+Various DBMS : MySQL, PostgreSQL, Microsoft SQL Server, and Oracle.
+1.Data Definition Language (DDL): Commands like CREATE, ALTER, and DROP define or modify databasestructures.
+2.Data Manipulation Language (DML): Commands like INSERT, UPDATE, and DELETE handle data withintables.
+3.Data Query Language (DQL): The SELECT command retrieves data from the database.
+4.Data Control Language (DCL): Commands like GRANT and REVOKE manage user permissions.
+5.Transaction Control Language (TCL): Commands like COMMIT and ROLLBACK manage database transactions
+
+
+
+
+SQL commands:
+1. SELECT: retrieves data from a database
+2. INSERT: adds new data to a database
+3. UPDATE: modifies existing data in a database
+4. DELETE: deletes data from a database
+5. CREATE: creates a new table or database
+6.DROP: deletes a table or database
