@@ -51,10 +51,4 @@ Various DBMS : MySQL, PostgreSQL, Microsoft SQL Server, and Oracle.
 
 
 
-SQL commands:
-1. SELECT: retrieves data from a database
-2. INSERT: adds new data to a database
-3. UPDATE: modifies existing data in a database
-4. DELETE: deletes data from a database
-5. CREATE: creates a new table or database
-6.DROP: deletes a table or database
+
